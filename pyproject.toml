@@ -1,0 +1,9 @@
+[project]
+name = "pilot"
+version = "0.1.0"
+description = "Throwaway pilot for the SuperPlane factory's merge gate."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
