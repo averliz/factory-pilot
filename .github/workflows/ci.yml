@@ -38,7 +38,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - run: python -m pip install --require-hashes --only-binary :all: -r requirements-ci.txt
+      - run: |
+          python -m pip install --require-hashes --only-binary :all: -r requirements-ci.txt
       - run: python -m pytest -q --junitxml="$RUNNER_TEMP/junit.xml"
       - name: Require real passes, not just a zero exit
         run: |
